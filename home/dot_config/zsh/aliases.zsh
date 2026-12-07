@@ -1,7 +1,6 @@
 # Shell aliases.
 
 if command -v eza >/dev/null 2>&1; then
-  alias ls="eza --icons -h --group-directories-first"
   alias ll="eza --icons -lh --group-directories-first"
   alias lla="eza --icons -lha --group-directories-first"
 fi
